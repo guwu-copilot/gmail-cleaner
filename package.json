@@ -1,0 +1,25 @@
+{
+  "name": "gmail-cleaner",
+  "version": "1.0.0",
+  "description": "",
+  "main": "deletePromotions.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/guwu-copilot/gmail-cleaner.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/guwu-copilot/gmail-cleaner/issues"
+  },
+  "homepage": "https://github.com/guwu-copilot/gmail-cleaner#readme",
+  "dependencies": {
+    "@google-cloud/local-auth": "^3.0.1",
+    "googleapis": "^171.4.0",
+    "open": "^11.0.0"
+  }
+}
